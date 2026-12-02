@@ -13,5 +13,5 @@ A collaborative client-server telemetry and analytics tool built during my BSc i
 * **Analytics API & Editor Visualization (`GET` Endpoints):** Queries stored telemetry using multi-table `JOIN`s, `ORDER BY`, and `MAX` aggregations filtered by `user_id` or `session_id`, serving structured JSON payloads to a custom Unity Editor visualization tool.
 
 ## Notes
-* **Server Status:** The backend and MySQL database were originally hosted on a UPC student server that was decommissioned after the course concluded. To run locally, import the schema into a local MySQL instance (e.g., XAMPP/WAMP) and update the database credentials and endpoint URLs.
+* **Server Status:** The backend and MySQL database were originally hosted on a UPC student server that was decommissioned after the course concluded.
 * **Credits:** Developed collaboratively as part of a university team project at UPC alongside https://github.com/Drauguer
